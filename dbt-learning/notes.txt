@@ -2,4 +2,5 @@ dbt overview:
 dbt does the transform step in the ELT process. It does not extract or load.
 This tool has become very popular with Analytics Engineers who help bridge the gap between Data Engineers and Data Analysts.
 dbt turns datasets into objects that can be imported into multiple data platforms.
-The transformations you execute in dbt will automatically appear in you data platforms
+The transformations you execute in dbt will automatically appear in you data platforms.
+dbt does not add to the warehouse but works with what is already there.
