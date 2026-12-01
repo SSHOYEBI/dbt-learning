@@ -4,3 +4,4 @@ This tool has become very popular with Analytics Engineers who help bridge the g
 dbt turns datasets into objects that can be imported into multiple data platforms.
 The transformations you execute in dbt will automatically appear in you data platforms.
 dbt does not add to the warehouse but works with what is already there.
+I want to see if git will show my changes.
